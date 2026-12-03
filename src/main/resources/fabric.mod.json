@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "trinketfix",
+	"version": "${version}",
+	"name": "TrinketFix",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/trinketfix/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"vao211.trinketfix.TrinketFix"
+		],
+		"client": [
+			"vao211.trinketfix.client.TrinketFixClient"
+		],
+		"fabric-datagen": [
+			"vao211.trinketfix.client.TrinketFixDataGenerator"
+		]
+	},
+	"mixins": [
+		"trinketfix.mixins.json",
+		{
+			"config": "trinketfix.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

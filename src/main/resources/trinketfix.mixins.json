@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "vao211.trinketfix.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+	"AbstractContainerMenuLastSlotsAccessor",
+    "InventoryMenuPostMixin",
+    "InventoryMenuQuickMoveMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
